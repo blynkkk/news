@@ -1,6 +1,12 @@
 {
   "list": [
     {
+      "path": "/list/htmldash.md",
+      "date": "12.3.2026",
+      "link": "Explore",
+      "URL": "https://www.blynk.io/blog/blynk-custom-html-dashboards-build-the-whole-device-page-in-code?utm_source=console&utm_medium=platform&utm_campaign=htmldash"
+    },
+    {
       "path": "/list/ota.md",
       "date": "11.18.2026",
       "link": "Explore",
