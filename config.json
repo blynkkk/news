@@ -1,6 +1,12 @@
 {
   "list": [
     {
+      "path": "/list/publiclink.md",
+      "date": "12.17.2026",
+      "link": "Explore",
+      "URL": "https://www.blynk.io/blog/share-a-blynk-device-dashboard-with-a-public-link?utm_source=console&utm_medium=platform&utm_campaign=publiclink"
+    },
+    {
       "path": "/list/htmldash.md",
       "date": "12.3.2026",
       "link": "Explore",
